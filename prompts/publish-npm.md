@@ -75,6 +75,7 @@ nrm use npm
 
 ```bash
 npm whoami --registry https://registry.npmjs.org/
+npm login
 ```
 
 - **异常处理**：若提示未登录（`ENEEDAUTH`）或登录态失效，请停止自动流程并提示我在交互式终端手动执行 `npm login` 完成认证后再继续；切勿在非交互终端中盲目等待输入。
